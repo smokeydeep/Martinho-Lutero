@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Martinho Lutero | Reforma Protestante</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+
+background:
+radial-gradient(
+circle at center,
+rgba(255,0,0,0.15),
+transparent 60%
+);
+
+pointer-events:none;
+z-index:1;
+}
+
+section{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:50px;
+position:relative;
+}
+
+.hero{
+background:
+linear-gradient(
+rgba(0,0,0,0.75),
+rgba(0,0,0,0.9)
+),
+url("lutero.jpg");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.nome-fundo{
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+font-family:'Cinzel',serif;
+
+font-size:clamp(4rem,14vw,12rem);
+
+font-weight:700;
+
+white-space:nowrap;
+
+color:rgba(255,255,255,0.03);
+
+-webkit-text-stroke:1px rgba(255,255,255,0.08);
+
+text-shadow:
+0 0 40px rgba(255,0,0,0.35),
+0 0 80px rgba(255,0,0,0.15);
+
+pointer-events:none;
+
+z-index:1;
+}
+
+.container{
+max-width:1000px;
+text-align:center;
+z-index:2;
+}
+
+h1{
+font-family:'Cinzel',serif;
+font-size:clamp(3rem,8vw,7rem);
+
+text-shadow:
+0 0 20px rgba(255,0,0,0.8),
+0 0 50px rgba(255,0,0,0.4);
+
+margin-bottom:20px;
+}
+
+h2{
+font-family:'Cinzel',serif;
+font-size:clamp(2rem,5vw,4rem);
+color:#ff4d4d;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.1rem;
+line-height:1.8;
+color:#ddd;
+}
+
+.card{
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(255,0,0,0.25);
+
+backdrop-filter:blur(10px);
+
+border-radius:20px;
+
+padding:40px;
+
+max-width:900px;
+
+box-shadow:
+0 0 25px rgba(255,0,0,0.2);
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+}
+
+.caixa{
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(255,0,0,0.25);
+
+padding:30px;
+
+border-radius:20px;
+
+min-height:250px;
+
+box-shadow:
+0 0 20px rgba(255,0,0,0.15);
+}
+
+.caixa h3{
+
+color:#ff4d4d;
+
+margin-bottom:15px;
+}
+
+footer{
+
+text-align:center;
+
+padding:40px;
+
+color:#999;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="nome-fundo">
+MARTINHO LUTERO
+</div>
+
+<div class="container">
+
+<h1>MARTINHO LUTERO</h1>
+
+<p>
+O homem que iniciou a Reforma Protestante
+e transformou a história da religião.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>AS 95 TESES</h2>
+
+<p>
+Em 1517, Martinho Lutero publicou suas famosas
+95 Teses criticando práticas da Igreja Católica,
+especialmente a venda de indulgências.
+Esse acontecimento marcou o início da Reforma Protestante.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>CURIOSIDADES</h2>
+
+<p>
+Martinho Lutero estudou na Universidade de Erfurt.
+Após sobreviver a uma forte tempestade com raios,
+decidiu cumprir uma promessa e tornar-se monge.
+</p>
+
+</div>
+
+</section>
+<section>
+
+<div class="container">
+
+<h2>CONHEÇA MAIS</h2>
+
+<div class="grid">
+
+<div class="caixa">
+
+<h3>Nascimento</h3>
+
+<p>
+Martinho Lutero nasceu em 1483,
+na cidade de Eisleben, na Alemanha.
+</p>
+
+</div>
+
+<div class="caixa">
+
+<h3>As Indulgências</h3>
+
+<p>
+Lutero criticava a venda de indulgências,
+prática que prometia reduzir punições pelos pecados.
+</p>
+
+</div>
+
+<div class="caixa">
+
+<h3>A Bíblia</h3>
+
+<p>
+Lutero traduziu a Bíblia para o alemão,
+permitindo que mais pessoas pudessem lê-la.
+</p>
+
+</div>
+
+<div class="caixa">
+
+<h3>Impacto Mundial</h3>
+
+<p>
+A Reforma Protestante influenciou
+a religião, a educação e a política
+em diversos países.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2>CRÉDITOS</h2>
+
+<div class="grid">
+
+<div class="caixa">
+
+<h3>Criador do Site</h3>
+
+<p>
+Juan
+</p>
+
+</div>
+
+<div class="caixa">
+
+<h3>Participantes</h3>
+
+<p>
+Juan<br>
+Mariana<br>
+Daniel<br>
+Davi<br>
+Guilherme<br>
+Mateus
+</p>
+
+</div>
+
+<div class="caixa">
+
+<h3>Agradecimentos</h3>
+
+<p>
+Agradecemos aos professores,
+à escola e a todos que contribuíram
+para a realização deste projeto.
+</p>
+
+</div>
+
+<div class="caixa">
+
+<h3>Objetivo</h3>
+
+<p>
+Apresentar de forma simples e interativa
+a história de Martinho Lutero e da
+Reforma Protestante.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+Desenvolvido por <strong>Juan</strong>
+
+</footer>
+
+</body>
+</html>
